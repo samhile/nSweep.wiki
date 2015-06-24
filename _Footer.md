@@ -7,6 +7,6 @@
 
 **_S_** = incoherent dynamics in Liouville space
 
-**_U_** = exp(i/h x (**_L_**+**_S_**)dt)
+**_U_** = exp(i/h x (**_L_**+**_S_**)dt)  Liouville space propagator
 
-p(t+dt) = **_U_**p(t)
+p(t+dt) = **_U_**p(t)  nSweep solves the master equation numerically
